@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/sanjaschreiber/Epinephrine-for-Bronchiolitis-/master/Forest-plots/Epinephrine%20vs.%20placebo%2C%20Admissions%20(outpatients).png)
