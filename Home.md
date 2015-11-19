@@ -15,9 +15,6 @@ This is a living systematic review with a meta-analysis on epinephrine efficacy 
 - **Primary outcomes:** rate of admission by days 1 and 7 of presentation for outpatients, and length of stay (LOS) for inpatients.
 - **Secondary outcomes:** clinical severity scores, pulmonary function, symptoms, quality of life and adverse events.
 
-- For the criteria of the studies, please check the **[Characteristics of the RCTs page](https://github.com/sanjaschreiber/Epinephrine-for-Bronchiolitis-/wiki/Characteristics-of-the-RCTs)** on the wiki.
 
-- For the current evidence, please check **[here](https://github.com/sanjaschreiber/Epinephrine-for-Bronchiolitis-/wiki/Current-evidence---Epinephrine-vs.-placebo,-Admissions-(outpatients))**
 
-- For the risk of bias assessment, please check the **[Risk of bias page](https://github.com/sanjaschreiber/Epinephrine-for-Bronchiolitis-/wiki/Risk-of-bias-for-the-included-studies)** on the Wiki.
 
